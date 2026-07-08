@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1127
+slug  : wormhole-toolkit
+seal  : 71e9dedfea706a884d0ac107d9b89b18b28a3391048ceeff39315994df0c3722
+prev  : 5b624d817317e32d10f2a06a0018d772ea91b535aa2b74e89700c6b47ae53c9a
+link  : 8dcf25b440fd10d229f946f33269f43df6cd7f67dabf066e9e1073aa5a9ece06
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
